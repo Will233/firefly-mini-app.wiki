@@ -1,6 +1,3 @@
-Welcome to the firefly-mini-app wiki!
-
-
 ### 微信小程序demo
 
 ### 萤火读书日记
